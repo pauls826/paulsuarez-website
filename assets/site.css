@@ -210,3 +210,14 @@ section.band .eyebrow{color:var(--teal)}
   .aside{border-top:2px dashed var(--line);padding-top:32px}
   .steps,.specs,.fees,.two{gap:14px}
 }
+
+/* Guides (added Dec 2026) */
+.prose table{width:100%;border-collapse:collapse;margin:8px 0 4px;font-size:.95rem}
+.prose th,.prose td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid rgba(127,140,170,.28)}
+.prose thead th{font-weight:700}
+.byline{margin-top:28px;font-size:.88rem;opacity:.8}
+.guide-list{list-style:none;padding:0;margin:0;display:grid;gap:14px}
+.guide-list a{display:grid;gap:4px;padding:18px 20px;border-radius:16px;border:1px solid rgba(127,140,170,.3);text-decoration:none;color:inherit}
+.guide-list a:hover{border-color:currentColor}
+.guide-list b{font-size:1.08rem}
+.guide-list span{font-size:.93rem;opacity:.8}
