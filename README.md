@@ -2,6 +2,8 @@
 
 Practice website for Paul Suarez, PMHNP-BC, served by GitHub Pages at https://www.paulsuarez.com.
 
-Pages (each is a folder with `index.html`): home, `adult-adhd-treatment/`, `adhd-medication-management/`, `fees/`, `about/`, `faq/`, `referrals/`. Shared styles live in `assets/site.css`. `contact/` and `home/` redirect old Wix links to the homepage.
+Pages (each is a folder with `index.html`): home, `adult-adhd-treatment/`, `adhd-medication-management/`, `fees/`, `about/`, `faq/`, `referrals/`. Shared styles live in `assets/site.css`. `contact/`, `home/`, `ebook/`, `landing/` and `book-online/` redirect old Wix links to the homepage.
+
+Analytics: GA4 tag `G-SC7GVJW0EN` (property "Paul A Suarez, MS, PMHNP-BC" under paulsuareznp@gmail.com) is in the `<head>` of each real page, with Google signals and ad personalization off. Clicks on IntakeQ booking links send a `book_appointment` event. Keep the tag off the booking page and anything with patient info.
 
 SEO files: `sitemap.xml` (update when adding pages), `robots.txt`, `llms.txt` (plain-language summary for AI search tools). Each page carries its own title, description, canonical URL and JSON-LD structured data.

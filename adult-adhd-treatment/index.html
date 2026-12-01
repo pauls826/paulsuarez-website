@@ -1,6 +1,14 @@
 <!doctype html>
 <html lang="en">
 <head>
+<!-- Google Analytics (GA4). Public pages only; no patient data. Ads signals off. -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SC7GVJW0EN"></script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('js',new Date());
+gtag('config','G-SC7GVJW0EN',{allow_google_signals:false,allow_ad_personalization_signals:false});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="intakeq.com/booking"]');if(a){gtag('event','book_appointment',{link_text:(a.textContent||'').trim().slice(0,60),page_path:location.pathname});}});
+</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Adult ADHD Treatment in New York by Telehealth | Paul Suarez, PMHNP-BC</title>
