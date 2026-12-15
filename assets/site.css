@@ -268,3 +268,9 @@ footer span:last-child a:hover{text-decoration:underline}
   .menu-away .bar .mnav:not(:focus-within){transform:translateY(-105%)}
   .menu-js{scroll-padding-top:190px}
 }
+/* ADHD Launchpad topic links (Dec 2026) */
+.vjump{display:flex;flex-wrap:wrap;gap:8px;padding-block:14px 6px}
+.vjump a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);text-decoration:none;font-weight:700;font-size:.92rem}
+.vjump a:hover{border-color:currentColor}
+.vjump span{color:var(--muted);font-variant-numeric:tabular-nums}
+@media (max-width:560px){.vjump{gap:6px}.vjump a{padding:6px 12px;font-size:.86rem;gap:6px}}
