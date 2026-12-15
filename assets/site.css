@@ -231,7 +231,7 @@ footer span:last-child a:hover{text-decoration:underline}
 /* ADHD Launchpad videos (Dec 2026) */
 .nav a{white-space:nowrap}
 @media (min-width:861px) and (max-width:1080px){.nav{gap:0}.nav a.l{padding:8px;font-size:.88rem}.nav .btn.sm{padding:7px 12px;font-size:.86rem}}
-@media (min-width:861px) and (max-width:960px){.brand small{display:none}.nav a.l{padding:8px 6px}}
+@media (min-width:861px) and (max-width:960px){.brand small{display:none}.brand b{font-size:1rem}.bar .wrap{gap:8px}.nav a.l{padding:8px 5px;font-size:.84rem}}
 .vgroup{padding-block:28px}
 .vgroup .sec-head{gap:6px;margin-bottom:18px}
 .vids{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
