@@ -274,3 +274,38 @@ footer span:last-child a:hover{text-decoration:underline}
 .vjump a:hover{border-color:currentColor}
 .vjump span{color:var(--muted);font-variant-numeric:tabular-nums}
 @media (max-width:560px){.vjump{gap:6px}.vjump a{padding:6px 12px;font-size:.86rem;gap:6px}}
+
+/* Appointment details on the homepage and NYC specialist page */
+.visit-facts,.visit-info{display:grid;gap:8px 16px;margin:0;padding:0;list-style:none;font-size:1rem;line-height:1.4}
+.visit-facts{grid-template-columns:max-content 1fr;column-gap:10px;font-weight:700}
+.visit-facts li,.accepting{display:flex;align-items:center;gap:9px}
+.accepting{font-weight:700}
+.accepting::before{content:"";flex:none;width:10px;height:10px;margin-inline:2px;background:#148551;border-radius:50%;box-shadow:0 0 0 4px rgba(20,151,89,.14)}
+.visit-facts li:not(.accepting)::before{content:"";flex:none;width:10px;height:5px;border:solid var(--teal);border-width:0 0 2.5px 2.5px;transform:translateY(-1px) rotate(-45deg);margin-right:1px}
+.nyc-hero{padding-block:32px 48px}
+.nyc-hero .hero-copy{gap:14px}
+.care-paths{grid-template-columns:repeat(4,minmax(0,1fr))}
+.care-paths .card-link{grid-template-rows:auto 1fr auto}
+.care-paths .go{padding-top:4px;font-size:1rem;text-wrap:balance}
+@media (max-width:1023px){.care-paths{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:600px){
+  .care-paths{grid-template-columns:1fr}
+  .hero-copy{gap:14px}
+  .hero-copy p{font-size:1.06rem;line-height:1.5}
+  .hero-copy .cta{gap:10px}
+  .hero-copy .btn{flex:1 0 auto;font-size:.95rem;padding-inline:12px}
+  .visit-facts{font-size:.92rem;grid-template-columns:1fr 1fr;gap:9px 12px}
+  .visit-facts li{gap:7px}
+  .visit-info{font-size:.95rem;text-wrap:balance}
+  .hero-art .note{right:0}
+}
+@media (max-width:500px){
+  .visit-facts{grid-template-columns:1fr;gap:5px}
+}
+@media (min-width:360px) and (max-width:389px){
+  .hero-copy .cta{gap:8px}
+  .hero-copy .btn{font-size:.91rem;padding-inline:10px}
+}
+@media (max-width:359px){
+  .hero-copy .btn{width:100%}
+}
