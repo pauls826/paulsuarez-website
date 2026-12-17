@@ -29,6 +29,11 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Kalam:wght@400;700&display=swap">
 <link rel="stylesheet" href="/assets/site.css">
+<style>
+#clinician-referral-types li { display: block; position: relative; padding-left: 38px; min-width: 0; }
+#clinician-referral-types li::before { position: absolute; left: 0; top: 0; }
+#clinician-referral-types li > span { display: inline; white-space: normal; }
+</style>
 </head>
 <body>
 <header class="bar">
@@ -51,7 +56,7 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
       <p>Many adults leave an ADHD evaluation with a clear diagnosis and a report full of recommendations, then spend weeks or months trying to find someone who will actually prescribe and follow up. That gap is where I come in. I'm a board-certified psychiatric nurse practitioner who has focused on adult ADHD for more than 10 years, and I see patients by telehealth anywhere in New York State.</p>
 
       <h2>Who refers to me</h2>
-      <ul class="checks">
+      <ul class="checks" id="clinician-referral-types">
         <li><span><b>Psychologists, neuropsychologists and ADHD testing centers</b> whose evaluations end with a recommendation for medication</span></li>
         <li><span><b>Therapists and coaches</b> working with adults whose attention and follow-through problems aren't improving with therapy alone</span></li>
         <li><span><b>Primary care clinicians</b> who would rather not manage stimulants long term, or who have a patient who isn't responding to a first medication</span></li>
